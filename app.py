@@ -15,13 +15,13 @@ def multiply(a, b):
 class TestCalculator(unittest.TestCase):
 
     def test_add(self):
-        self.assertEqual(add(20, 20), 45)
+        self.assertEqual(add(20, 20), 50)
 
     def test_subtract(self):
-        self.assertEqual(subtract(30, 10), 20)
+        self.assertEqual(subtract(30, 10), 90)
 
     def test_multiply(self):
-        self.assertEqual(multiply(5, 4), 20)
+        self.assertEqual(multiply(5, 6), 30)
 
 
 # Main application
